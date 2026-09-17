@@ -14,44 +14,70 @@ const SITE_DESCRIPTION = "World map, featured trips, and a grid of journeys.";
 type Trip = {
   slug: string;
   title: string;
-  where: string;
-  country?: string;
+  subtitle: string;
   cover: string;
-  summary: string;
 };
 
 const TRIPS: Trip[] = [
   {
-    slug: "florence-wedding",
-    title: "Florence Wedding",
-    where: "Florence, Italy",
-    country: "Italy",
+    slug: "florence",
+    title: "Florence",
+    subtitle: "Italian Wedding",
     cover: "/images/travel/amsterdam/amsterdam-cover.jpg",
-    summary: "Quick getaway to celebrate love on the vineyards",
   },
   {
     slug: "catalonia",
-    title: "Catalonia Beaches",
-    where: "Catalonia, Spain",
-    country: "Spain",
+    title: "Catalonia",
+    subtitle: "Catalonia, Spain",
     cover: "/images/travel/krakow/cover.jpg",
-    summary: "Summer Holiday in Spain",
   },
   {
     slug: "porto",
-    title: "Porto, Portugal",
-    where: "The Undefeated City",
-    country: "Portugal",
+    title: "Porto",
+    subtitle: "The Undefeated City",
     cover: "/images/travel/porto/1.jpg",
-    summary: "A loop through four national parks.",
   },
   {
     slug: "tromso",
     title: "Tromsø, Norway",
-    where: "Paris of the North",
-    country: "Norway",
+    subtitle: "Paris of the North",
     cover: "/images/travel/utah/cover.jpg",
-    summary: "A loop through four national parks.",
+  },
+  {
+    slug: "greenland",
+    title: "Nuuk, Greenland",
+    subtitle: "World's Most Northerly Capital-The Headland",
+    cover: "/images/travel/nuuk/1.jpg",
+  },
+  {
+    slug: "montana",
+    title: "Red Lodge, MT",
+    subtitle: "USA",
+    cover: "/images/travel/redlodge/1.jpg",
+  },
+  {
+    slug: "belgium",
+    title: "Belgium",
+    subtitle: "In Bruges ... & Ghent",
+    cover: "/images/travel/nuuk/1.jpg",
+  },
+  {
+    slug: "",
+    title: "Grand Canyon",
+    subtitle: "The Upside-Down Mountain",
+    cover: "/images/travel/nuuk/1.jpg",
+  },
+   {
+    slug: "",
+    title: "Great Britain",
+    subtitle: "Magna Britannia",
+    cover: "/images/travel/nuuk/1.jpg",
+  },
+  {
+    slug: "",
+    title: "Jackson Hole",
+    subtitle: "Grand Teton & Yellowstone",
+    cover: "/images/travel/nuuk/1.jpg",
   }
 ];
 
@@ -84,8 +110,8 @@ const FEATURED = [...TRIPS];
           <img class="cover" src={t.cover} alt={`${t.title} cover`} />
         </a>
         <div class="body">
-          <div class="title">{t.country ?? t.where}</div>
-          <div class="subtitle">{t.title}</div>
+          <div class="title">{t.title}</div>
+          <div class="subtitle">{t.subtitle}</div>
         </div>
       </article>
     ))}
