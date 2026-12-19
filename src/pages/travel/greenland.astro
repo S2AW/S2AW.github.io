@@ -1,8 +1,9 @@
 ---
 import MainLayout2 from "../../layouts/mainlayout2.astro";
+import "flag-icons/css/flag-icons.min.css";
 
 const SITE_TITLE = "Stephen — Nuuk, Greenland";
-const SITE_DESCRIPTION = "Personal travel notes and photos from a month of work in Nuul, Greenland.";
+const SITE_DESCRIPTION = "Personal travel notes and photos from a month of work in Nuuk, Greenland.";
 ---
 
 <MainLayout2
@@ -47,7 +48,7 @@ const SITE_DESCRIPTION = "Personal travel notes and photos from a month of work 
         </div>
         <div>
           <div class="meta-label">Why Go</div>
-          <div class="meta-value">Work, adventure, fishing, arctic</div>
+          <div class="meta-value">Critical minerals, adventure, fishing, arctic</div>
         </div>
       </div>
     </aside>
@@ -86,23 +87,25 @@ const SITE_DESCRIPTION = "Personal travel notes and photos from a month of work 
     </p>
       
     <div class="photo-row photo-row--2">
-      <div class="img-wrap" style="--img-scale:0.5;">
+      <div class="img-wrap" style="--img-scale:0.9;">
         <img
           src="/images/travel/nuuk/2.jpg"
           alt="Hans Egede House flying the Greenland Flag"
         />
-        <div class="caption">Hans Egede House flying the Greenland Flag 🇬🇱.</div>
+        <div class="caption">Hans Egede House flying the Greenland Flag <span class="fi fi-gl" aria-hidden="true"></span>.
+        </div>
       </div>
-      <div class="img-wrap" style="--img-scale:0.5;">
+      <div class="img-wrap" style="--img-scale:0.9;">
         <img
           src="/images/travel/nuuk/3.jpg"
-          alt="Cityscape of Porto"
+          alt="Mother of the Sea"
         />
-        <div class="caption">Overlooking Porto's cityscape.</div>
+        <div class="caption">The Mother of the Sea statue in the tides.
+        </div>
       </div>
     </div>
   </section>
-
+<!-- 
   <section class="section">
     <h2>Understand</h2>
     <p>
@@ -590,7 +593,7 @@ const SITE_DESCRIPTION = "Personal travel notes and photos from a month of work 
         <div class="caption">Sunset over Porto to close out the trip.</div>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <style>
     .breadcrumb {
